@@ -35,7 +35,7 @@ public class SlotsManager : MonoBehaviour
             if (slot.cardSO == null) continue;
 
             slot.cardSO.UseCard(holder, deckManager[player]);
-            await Awaitable.WaitForSecondsAsync(1, ct);
+            await Awaitable.WaitForSecondsAsync(slot.cardSO.AnimationTime, ct);
         }
         turnData.SendTurnData();
         await Awaitable.WaitForSecondsAsync(1, ct);

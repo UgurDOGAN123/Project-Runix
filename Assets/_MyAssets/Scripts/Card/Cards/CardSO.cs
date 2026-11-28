@@ -26,9 +26,23 @@ namespace Runix.Card
         public int Value;
         public Element element;
         public CardType cardType;
-        [SerializeField] int DestroyTime;
 
         protected virtual CardType ExpectedCardType => cardType;
+
+        public float AnimationTime
+        {
+            get
+            {
+                if (animator == null) return 0f;
+
+                float longest = 0f;
+                foreach (var clip in animator.animationClips)
+                    if (clip != null && clip.length > longest)
+                        longest = clip.length;
+                return longest;
+            }
+        }
+
         /*
         protected virtual void OnValidate()
         {
@@ -61,7 +75,7 @@ namespace Runix.Card
                 {
                     Debug.LogError(cardName + " animator null");
                 }
-                Destroy(fireBall, DestroyTime);
+                Destroy(fireBall, AnimationTime);
             }
             else
             {
