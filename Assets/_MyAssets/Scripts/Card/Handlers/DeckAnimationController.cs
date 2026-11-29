@@ -6,6 +6,8 @@ namespace Runix.Card
     {
         [SerializeField] Animator myAnimator;
 
+
+
         public float AnimationTime
         {
             get
