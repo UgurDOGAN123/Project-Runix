@@ -43,23 +43,21 @@ namespace Runix.Card
             }
         }
 
-        /*
+
         protected virtual void OnValidate()
         {
-            if (animPrefab == null)
-                Debug.LogWarning($"[{name}] Anim Prefab atanmamýþ, efekt görünmez.", this);
-            else if (animator == null)
+            // if (animPrefab == null)
+            // Debug.LogWarning($"[{name}] Anim Prefab atanmamýþ, efekt görünmez.", this);
+            if (animator == null)
                 Debug.LogWarning($"[{name}] Animator atanmamýþ.", this);
-            if (DestroyTime <= 0)
-                Debug.LogWarning($"[{name}] Destroy Time 0: efekt hiç görünmeden silinir.", this);
             if (Value <= 0)
                 Debug.LogWarning($"[{name}] Value 0 ya da negatif.", this);
-            if (CardImage == null)
-                Debug.LogWarning($"[{name}] Card Image atanmamýþ.", this);
+            //if (CardImage == null)
+            //Debug.LogWarning($"[{name}] Card Image atanmamýþ.", this);
             if (cardType != ExpectedCardType)
                 Debug.LogWarning($"[{name}] Card Type '{cardType}' ama bu kart '{ExpectedCardType}' olmalý.", this);
         }
-        */
+
         public virtual void UseCard(TurnDataHolder turnDataHolder, DeckManager deckManagers)
         {
             deckManagers.MoveToTrash(this);
