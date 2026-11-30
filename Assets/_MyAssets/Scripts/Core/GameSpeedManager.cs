@@ -8,15 +8,25 @@ namespace Runix.Managers
         [SerializeField] int currentSpeed = 1;
         [SerializeField] GameObject EscPanel;
 
-        public event Action<int> OnSpeedChanced;
+        public event Action<int> OnSpeedChanged;
         private void Start()
         {
             ChangeGameSpeed(1);
         }
-
+        private void OnDestroy()
+        {
+            Time.timeScale = 1;
+        }
 
         private void Update()
         {
+            if (Input.GetKeyDown(KeyCode.Escape))
+            {
+                EscPanelActive();
+            }
+            if (EscPanel.activeInHierarchy)
+                return;
+
             if (Input.GetKeyDown(KeyCode.Tab))
             {
                 NextSpeed();
@@ -40,10 +50,6 @@ namespace Runix.Managers
             {
                 ChangeGameSpeed(3);
             }
-            else if (Input.GetKeyDown(KeyCode.Escape))
-            {
-                EscPanelActive();
-            }
         }
 
         // tab fonk
@@ -62,7 +68,7 @@ namespace Runix.Managers
                 currentSpeed = speed;
 
             Time.timeScale = speed;
-            OnSpeedChanced?.Invoke(speed);
+            OnSpeedChanged?.Invoke(speed);
         }
 
         //esc fonk

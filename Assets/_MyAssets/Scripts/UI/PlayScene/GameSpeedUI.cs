@@ -10,23 +10,29 @@ namespace Runix.UI
         [SerializeField] Color MainColor = Color.white;
         [SerializeField] Color SelectedColor = Color.red;
         [SerializeField] GameSpeedManager speedManager;
+        Image myImage;
+
+        private void Awake()
+        {
+            myImage = GetComponent<Image>();
+        }
 
         private void OnEnable()
         {
-            speedManager.OnSpeedChanced += ChangeGameSpeed;
+            speedManager.OnSpeedChanged += ChangeGameSpeed;
         }
 
         private void OnDisable()
         {
-            speedManager.OnSpeedChanced -= ChangeGameSpeed;
+            speedManager.OnSpeedChanged -= ChangeGameSpeed;
         }
 
         void ChangeGameSpeed(int gameSpeed)
         {
             if (SpeedID == gameSpeed)
-                GetComponent<Image>().color = SelectedColor;
+                myImage.color = SelectedColor;
             else
-                GetComponent<Image>().color = MainColor;
+                myImage.color = MainColor;
         }
     }
 }
