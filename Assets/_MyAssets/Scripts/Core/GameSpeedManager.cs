@@ -1,75 +1,82 @@
 using System;
 using UnityEngine;
 
-public class GameSpeedManager : MonoBehaviour
+namespace Runix.Managers
 {
-    [SerializeField] int currentSpeed = 1;
-    [SerializeField] GameObject EscPanel;
-
-    public Action<int> OnSpeedChanced;
-
-
-    private void Update()
+    public class GameSpeedManager : MonoBehaviour
     {
-        if (Input.GetKeyDown(KeyCode.Tab))
+        [SerializeField] int currentSpeed = 1;
+        [SerializeField] GameObject EscPanel;
+
+        public event Action<int> OnSpeedChanced;
+        private void Start()
         {
-            NextSpeed();
+            ChangeGameSpeed(1);
         }
-        else if (Input.GetKeyDown(KeyCode.Space))
+
+
+        private void Update()
         {
-            if (Time.timeScale != 0)
-                ChangeGameSpeed(0);
+            if (Input.GetKeyDown(KeyCode.Tab))
+            {
+                NextSpeed();
+            }
+            else if (Input.GetKeyDown(KeyCode.Space))
+            {
+                if (Time.timeScale != 0)
+                    ChangeGameSpeed(0);
+                else
+                    ChangeGameSpeed(currentSpeed);
+            }
+            else if (Input.GetKeyDown(KeyCode.Alpha1))
+            {
+                ChangeGameSpeed(1);
+            }
+            else if (Input.GetKeyDown(KeyCode.Alpha2))
+            {
+                ChangeGameSpeed(2);
+            }
+            else if (Input.GetKeyDown(KeyCode.Alpha3))
+            {
+                ChangeGameSpeed(3);
+            }
+            else if (Input.GetKeyDown(KeyCode.Escape))
+            {
+                EscPanelActive();
+            }
+        }
+
+        // tab fonk
+        void NextSpeed()
+        {
+            if (currentSpeed != 3)
+                ChangeGameSpeed(currentSpeed + 1);
             else
+                ChangeGameSpeed(1);
+        }
+
+        //space, 1,2,3 fonk
+        public void ChangeGameSpeed(int speed)
+        {
+            if (speed != 0)
+                currentSpeed = speed;
+
+            Time.timeScale = speed;
+            OnSpeedChanced?.Invoke(speed);
+        }
+
+        //esc fonk
+        void EscPanelActive()
+        {
+            EscPanel.SetActive(!EscPanel.activeInHierarchy);
+            if (EscPanel.activeInHierarchy)
+            {
+                ChangeGameSpeed(0);
+            }
+            else
+            {
                 ChangeGameSpeed(currentSpeed);
-        }
-        else if (Input.GetKeyDown(KeyCode.Alpha1))
-        {
-            ChangeGameSpeed(1);
-        }
-        else if (Input.GetKeyDown(KeyCode.Alpha2))
-        {
-            ChangeGameSpeed(2);
-        }
-        else if (Input.GetKeyDown(KeyCode.Alpha3))
-        {
-            ChangeGameSpeed(3);
-        }
-        else if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            EscPanelActive();
-        }
-    }
-
-    // tab fonk
-    void NextSpeed()
-    {
-        if (currentSpeed != 3)
-            ChangeGameSpeed(currentSpeed + 1);
-        else
-            ChangeGameSpeed(1);
-    }
-
-    //space, 1,2,3 fonk
-    void ChangeGameSpeed(int speed)
-    {
-        if (speed != 0)
-            currentSpeed = speed;
-
-        Time.timeScale = speed;
-        OnSpeedChanced?.Invoke(speed);
-    }
-
-    //esc fonk
-    void EscPanelActive()
-    {
-        EscPanel.SetActive(!EscPanel.activeInHierarchy);
-        if (EscPanel.activeInHierarchy)
-        {
-            ChangeGameSpeed(0);
-        }
-        else
-        {
-            ChangeGameSpeed(currentSpeed);
+            }
         }
     }
 }
