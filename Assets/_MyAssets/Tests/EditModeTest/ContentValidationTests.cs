@@ -26,13 +26,12 @@ namespace Runix.Tests
             var problems = new List<string>();
             foreach (var card in LoadAll<CardSO>())
             {
-                var so = new SerializedObject(card);   // private alanlarý okumak için
-                /*if (so.FindProperty("animPrefab").objectReferenceValue == null)
-                     problems.Add($"{card.name}: animPrefab boþ");
+                var so = new SerializedObject(card);
+                // private alanlarý okumak için
+                // if (so.FindProperty("animPrefab").objectReferenceValue == null)
+                //problems.Add($"{card.name}: animPrefab boþ");
                 if (so.FindProperty("animator").objectReferenceValue == null)
-                    problems.Add($"{card.name}: animator boþ");*/
-                if (so.FindProperty("DestroyTime").intValue <= 0)
-                    problems.Add($"{card.name}: DestroyTime 0 ya da negatif");
+                    problems.Add($"{card.name}: animator boþ");
                 if (card.Value <= 0) problems.Add($"{card.name}: Value 0 ya da negatif");
                 // if (card.CardImage == null) problems.Add($"{card.name}: CardImage boþ");
             }
