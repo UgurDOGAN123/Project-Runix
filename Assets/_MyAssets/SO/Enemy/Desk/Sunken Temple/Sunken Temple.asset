@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
   DeskName: ' Sunken Temple'
   Description: 
-  Icon: {fileID: 0}
+  Icon: {fileID: 21300000, guid: 645de94f48af45e43a0212fb0aef0a3a, type: 3}
   EnemyLists:
   - Enemies:
     - {fileID: 11400000, guid: 37e76f90cac4c04429bf721a6b4c19fc, type: 2}
