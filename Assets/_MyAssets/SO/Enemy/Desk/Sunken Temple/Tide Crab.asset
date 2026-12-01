@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
+  m_Name: Tide Crab
+  m_EditorClassIdentifier: Runix.Scripts::Runix.Enemy.EnemySO
+  characterName: Tide Crab
+  description: 
+  deckLimits:
+    MaxHandCardCount: 8
+    StartCardCount: 4
+    EveryTurnAddCardCount: 3
+  hpValues:
+    maxHp: 700
+    maxDefense: 60
+  elementDeck: {fileID: 11400000, guid: 00ed8c91d2ab75a43ac75735593fe793, type: 2}
+  specialDeck: {fileID: 0}
+  ability: {fileID: 11400000, guid: 98816953733bdbe469afd93c0d4efc6c, type: 2}
+  EnemyType: 0
+  Pattern: {fileID: 11400000, guid: 31f52031dc9b41a499ca686598b50adb, type: 2}
+  EnemyIcon: {fileID: 0}
