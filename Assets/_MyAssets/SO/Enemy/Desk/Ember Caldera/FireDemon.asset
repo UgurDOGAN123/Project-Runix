@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
+  m_Name: FireDemon
+  m_EditorClassIdentifier: Assembly-CSharp::Runix.Enemy.EnemySO
+  characterName: 'Fire Demon '
+  description: Fights with Fire cards and curses you with fire.
+  deckLimits:
+    MaxHandCardCount: 8
+    StartCardCount: 4
+    EveryTurnAddCardCount: 4
+  hpValues:
+    maxHp: 1000
+    maxDefense: 80
+  elementDeck: {fileID: 11400000, guid: bc54ba0c67c4ca44e86697c63ff5605a, type: 2}
+  specialDeck: {fileID: 0}
+  ability: {fileID: 11400000, guid: a8912f85e9e9b944e8b56207404a285b, type: 2}
+  EnemyType: 0
+  Pattern: {fileID: 11400000, guid: 31f52031dc9b41a499ca686598b50adb, type: 2}
+  EnemyIcon: {fileID: 21300000, guid: 39000bea31a389b4395aab35926cb042, type: 3}

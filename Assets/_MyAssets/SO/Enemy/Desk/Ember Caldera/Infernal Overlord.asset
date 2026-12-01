@@ -10,20 +10,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
-  m_Name: FireDemon
-  m_EditorClassIdentifier: Assembly-CSharp::Runix.Enemy.EnemySO
-  characterName: 'Fire Demon '
-  description: Fights with Fire cards and curses you with fire.
+  m_Name: Infernal Overlord
+  m_EditorClassIdentifier: Runix.Scripts::Runix.Enemy.EnemySO
+  characterName: Infernal Overlord
+  description: 
   deckLimits:
     MaxHandCardCount: 8
-    StartCardCount: 4
-    EveryTurnAddCardCount: 4
+    StartCardCount: 6
+    EveryTurnAddCardCount: 5
   hpValues:
-    maxHp: 1000
-    maxDefense: 80
+    maxHp: 1200
+    maxDefense: 100
   elementDeck: {fileID: 11400000, guid: bc54ba0c67c4ca44e86697c63ff5605a, type: 2}
-  specialDeck: {fileID: 0}
+  specialDeck: {fileID: 11400000, guid: 75d67b67e797e61459c0785bcb902df7, type: 2}
   ability: {fileID: 11400000, guid: a8912f85e9e9b944e8b56207404a285b, type: 2}
-  EnemyType: 0
-  Pattern: {fileID: 11400000, guid: 31f52031dc9b41a499ca686598b50adb, type: 2}
-  EnemyIcon: {fileID: 0}
+  EnemyType: 1
+  Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
+  EnemyIcon: {fileID: 21300000, guid: 4cf22496f75b44c4bb8b7a182c4c18a2, type: 3}
