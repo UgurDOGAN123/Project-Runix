@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: daec9a26d69e28d4ab8c88ddb03615af, type: 3}
+  m_Name: Frozen Mirror Lake
+  m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
+  DeskName: Frozen Mirror Lake
+  Description: 
+  Icon: {fileID: 21300000, guid: a8c1c088e9c1f0a4aaf0e2bc28866166, type: 3}
+  EnemyLists:
+  - Enemies:
+    - {fileID: 11400000, guid: bbe6dea0414f9364ea27d1fdb41171df, type: 2}
+    - {fileID: 11400000, guid: 20b37d9c8f840944a9376df65841fd16, type: 2}
+    minDesk: 1
+    maxDesk: 2
+  - Enemies:
+    - {fileID: 11400000, guid: bbe6dea0414f9364ea27d1fdb41171df, type: 2}
+    - {fileID: 11400000, guid: 20b37d9c8f840944a9376df65841fd16, type: 2}
+    - {fileID: 11400000, guid: fecf6552b7cb45646a3ac688ba661636, type: 2}
+    minDesk: 2
+    maxDesk: 4
+  - Enemies:
+    - {fileID: 11400000, guid: 20b37d9c8f840944a9376df65841fd16, type: 2}
+    - {fileID: 11400000, guid: fecf6552b7cb45646a3ac688ba661636, type: 2}
+    minDesk: 2
+    maxDesk: 4
+  - Enemies:
+    - {fileID: 11400000, guid: 919f369999fdabc4d9006de1497b9188, type: 2}
+    minDesk: 1
+    maxDesk: 2

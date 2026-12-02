@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
+  m_Name: Ice Mirror
+  m_EditorClassIdentifier: Assembly-CSharp::Runix.Enemy.EnemySO
+  characterName: Ice Mirror
+  description: Fights with Fire cards and curses you with fire.
+  deckLimits:
+    MaxHandCardCount: 8
+    StartCardCount: 4
+    EveryTurnAddCardCount: 4
+  hpValues:
+    maxHp: 1000
+    maxDefense: 80
+  elementDeck: {fileID: 11400000, guid: 084da81b394ab5b4081334ffde56bd5b, type: 2}
+  specialDeck: {fileID: 11400000, guid: 401195e1d0b54214190cd23e907e7192, type: 2}
+  ability: {fileID: 0}
+  EnemyType: 0
+  Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
+  EnemyIcon: {fileID: 21300000, guid: afc7c0ec6b6860e4ab8ef65a475bad27, type: 3}
