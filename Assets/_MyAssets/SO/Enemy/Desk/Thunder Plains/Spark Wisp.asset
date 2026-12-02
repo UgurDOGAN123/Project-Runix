@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
   m_Name: Spark Wisp
   m_EditorClassIdentifier: Runix.Scripts::Runix.Enemy.EnemySO
-  characterName: Rock Beetle
+  characterName: Spark Wisp
   description: 
   deckLimits:
     MaxHandCardCount: 8
@@ -20,10 +20,10 @@ MonoBehaviour:
     EveryTurnAddCardCount: 3
   hpValues:
     maxHp: 700
-    maxDefense: 70
-  elementDeck: {fileID: 11400000, guid: 73a55a5360e6e7949b6f19cf255be961, type: 2}
+    maxDefense: 60
+  elementDeck: {fileID: 11400000, guid: edd1f4923e93ae149bfb5b57436add15, type: 2}
   specialDeck: {fileID: 0}
-  ability: {fileID: 11400000, guid: 98816953733bdbe469afd93c0d4efc6c, type: 2}
+  ability: {fileID: 11400000, guid: 1453117fbfe688747a24a1196c28a6c5, type: 2}
   EnemyType: 0
   Pattern: {fileID: 11400000, guid: 31f52031dc9b41a499ca686598b50adb, type: 2}
-  EnemyIcon: {fileID: 0}
+  EnemyIcon: {fileID: 21300000, guid: 021d8fb6a4b08504f8b51df6f18d524f, type: 3}

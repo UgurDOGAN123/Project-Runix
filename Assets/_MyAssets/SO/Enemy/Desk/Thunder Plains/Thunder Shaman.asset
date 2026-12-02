@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
   m_Name: Thunder Shaman
   m_EditorClassIdentifier: Runix.Scripts::Runix.Enemy.EnemySO
-  characterName: Mine Golem
+  characterName: Thunder Shaman
   description: 
   deckLimits:
     MaxHandCardCount: 8
@@ -22,8 +22,8 @@ MonoBehaviour:
     maxHp: 1100
     maxDefense: 90
   elementDeck: {fileID: 11400000, guid: edd1f4923e93ae149bfb5b57436add15, type: 2}
-  specialDeck: {fileID: 11400000, guid: 78c20e03743b6124091aa6d30b430af8, type: 2}
-  ability: {fileID: 11400000, guid: d3701341ac009774faf84669832c8436, type: 2}
+  specialDeck: {fileID: 11400000, guid: a83e907bc0c48fb4e9bdf748414b7a36, type: 2}
+  ability: {fileID: 11400000, guid: 98816953733bdbe469afd93c0d4efc6c, type: 2}
   EnemyType: 0
   Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
-  EnemyIcon: {fileID: 0}
+  EnemyIcon: {fileID: 21300000, guid: 85996317248419244965af88171cd4f6, type: 3}

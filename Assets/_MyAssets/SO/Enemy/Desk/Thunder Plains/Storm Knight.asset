@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
   m_Name: Storm Knight
   m_EditorClassIdentifier: Assembly-CSharp::Runix.Enemy.EnemySO
-  characterName: Stone Guardian
+  characterName: Storm Knight
   description: Fights with Fire cards and curses you with fire.
   deckLimits:
     MaxHandCardCount: 8
@@ -20,10 +20,10 @@ MonoBehaviour:
     EveryTurnAddCardCount: 4
   hpValues:
     maxHp: 1000
-    maxDefense: 90
+    maxDefense: 80
   elementDeck: {fileID: 11400000, guid: edd1f4923e93ae149bfb5b57436add15, type: 2}
-  specialDeck: {fileID: 11400000, guid: 78c20e03743b6124091aa6d30b430af8, type: 2}
+  specialDeck: {fileID: 11400000, guid: a83e907bc0c48fb4e9bdf748414b7a36, type: 2}
   ability: {fileID: 0}
   EnemyType: 0
   Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
-  EnemyIcon: {fileID: 0}
+  EnemyIcon: {fileID: 21300000, guid: 2c20aa0ca9a0fb641a6df2fea5beae17, type: 3}
