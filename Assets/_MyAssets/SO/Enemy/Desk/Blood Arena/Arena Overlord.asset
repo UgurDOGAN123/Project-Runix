@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
+  m_Name: Arena Overlord
+  m_EditorClassIdentifier: Runix.Scripts::Runix.Enemy.EnemySO
+  characterName: Arena Overlord
+  description: 
+  deckLimits:
+    MaxHandCardCount: 8
+    StartCardCount: 6
+    EveryTurnAddCardCount: 5
+  hpValues:
+    maxHp: 1200
+    maxDefense: 100
+  elementDeck: {fileID: 11400000, guid: 5ebc00f45130ca64abef563d804af550, type: 2}
+  specialDeck: {fileID: 11400000, guid: 7051a74e215b409479905b16b268e9cd, type: 2}
+  ability: {fileID: 11400000, guid: a30ba6add638c9749bcd2d14f3c5d678, type: 2}
+  EnemyType: 1
+  Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
+  EnemyIcon: {fileID: 21300000, guid: c52090dfb06ed8340bb7f007d7e37c6a, type: 3}
