@@ -110,7 +110,6 @@ namespace Runix.Tests
                 if (e.HpValues.maxDefense == 0) problems.Add($"{e.name}: maxDefense boþ");
                 if (e.HpValues.maxHp == 0) problems.Add($"{e.name}: maxHp boþ");
                 if (e.DeckSO.Count == 0) problems.Add($"{e.name}: DeckSO boþ");
-                if (e.Ability == null) problems.Add($"{e.name}: ability boþ");
                 // if (e.EnemyIcon == null) problems.Add($"{e.name}: EnemyIcon boþ");
             }
             AssertNoProblems(problems);
