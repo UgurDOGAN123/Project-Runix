@@ -12,27 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daec9a26d69e28d4ab8c88ddb03615af, type: 3}
   m_Name: Venom Jungle
   m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
-  DeskName: Iron Depths
+  DeskName: Venom Jungle
   Description: 
-  Icon: {fileID: 21300000, guid: c136a2ee6e0f5eb4dbba63594f0fe130, type: 3}
+  Icon: {fileID: 21300000, guid: f59ed5b06aea90649880dbf6893e4868, type: 3}
   EnemyLists:
-  - Enemies:
-    - {fileID: 11400000, guid: ebafc23e238c14d4fb443b0a5316a10a, type: 2}
-    - {fileID: 11400000, guid: 16a54c1790b76cc46b98a5f161cc34b5, type: 2}
+  - Enemies: []
     minDesk: 1
     maxDesk: 2
-  - Enemies:
-    - {fileID: 11400000, guid: ebafc23e238c14d4fb443b0a5316a10a, type: 2}
-    - {fileID: 11400000, guid: 16a54c1790b76cc46b98a5f161cc34b5, type: 2}
-    - {fileID: 11400000, guid: 1a3d0311bd8ddc14084c6332f44091c8, type: 2}
+  - Enemies: []
     minDesk: 2
     maxDesk: 4
-  - Enemies:
-    - {fileID: 11400000, guid: 1a3d0311bd8ddc14084c6332f44091c8, type: 2}
-    - {fileID: 11400000, guid: 16a54c1790b76cc46b98a5f161cc34b5, type: 2}
+  - Enemies: []
     minDesk: 2
     maxDesk: 4
-  - Enemies:
-    - {fileID: 11400000, guid: 3224ffc5063e5884d92de94bf89c6fc5, type: 2}
+  - Enemies: []
     minDesk: 1
     maxDesk: 2

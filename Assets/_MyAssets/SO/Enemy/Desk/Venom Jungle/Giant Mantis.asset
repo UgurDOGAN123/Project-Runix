@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d89850ca99ebb2a49bb37be2a6d31005, type: 3}
   m_Name: Giant Mantis
   m_EditorClassIdentifier: Assembly-CSharp::Runix.Enemy.EnemySO
-  characterName: Stone Guardian
+  characterName: Giant Mantis
   description: Fights with Fire cards and curses you with fire.
   deckLimits:
     MaxHandCardCount: 8
@@ -20,10 +20,10 @@ MonoBehaviour:
     EveryTurnAddCardCount: 4
   hpValues:
     maxHp: 1000
-    maxDefense: 90
+    maxDefense: 80
   elementDeck: {fileID: 11400000, guid: 386804251a8ab2a4083f3480bd31d249, type: 2}
-  specialDeck: {fileID: 11400000, guid: 78c20e03743b6124091aa6d30b430af8, type: 2}
+  specialDeck: {fileID: 11400000, guid: 293fec64190d0b74788224cc2e06c9fc, type: 2}
   ability: {fileID: 0}
   EnemyType: 0
   Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
-  EnemyIcon: {fileID: 0}
+  EnemyIcon: {fileID: 21300000, guid: 88f019d40003b9049ab0c157b385768b, type: 3}
