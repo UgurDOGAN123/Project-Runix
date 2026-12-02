@@ -26,4 +26,4 @@ MonoBehaviour:
   ability: {fileID: 11400000, guid: dcc749fff41fd524e8b719558b0152fd, type: 2}
   EnemyType: 1
   Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
-  EnemyIcon: {fileID: 0}
+  EnemyIcon: {fileID: 21300000, guid: 33293be988790a64b922272247c32d51, type: 3}

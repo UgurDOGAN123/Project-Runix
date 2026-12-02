@@ -22,8 +22,8 @@ MonoBehaviour:
     maxHp: 1100
     maxDefense: 90
   elementDeck: {fileID: 11400000, guid: 7f90c63ca87bffd49a47cf802bb28169, type: 2}
-  specialDeck: {fileID: 11400000, guid: b31fd48afafe5664f934a45633320626, type: 2}
+  specialDeck: {fileID: 11400000, guid: 6f6314d1d6212fc4aa8466363f77cc9a, type: 2}
   ability: {fileID: 11400000, guid: dcc749fff41fd524e8b719558b0152fd, type: 2}
   EnemyType: 0
   Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
-  EnemyIcon: {fileID: 0}
+  EnemyIcon: {fileID: 21300000, guid: 7316a82afbb84a64ba124253615c0f78, type: 3}
