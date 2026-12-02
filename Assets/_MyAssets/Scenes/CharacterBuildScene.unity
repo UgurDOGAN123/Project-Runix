@@ -1519,7 +1519,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runix.Scripts::MapSelectButton
   target: {fileID: 846942532}
-  data: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+  data: {fileID: 11400000, guid: dbf3d132509db4b42a0d2228296d9681, type: 2}
   normaltext: 
 --- !u!114 &301552562
 MonoBehaviour:
@@ -1582,7 +1582,7 @@ MonoBehaviour:
         m_MethodName: GetDeskEnemiesSO
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+          m_ObjectArgument: {fileID: 11400000, guid: dbf3d132509db4b42a0d2228296d9681, type: 2}
           m_ObjectArgumentAssemblyTypeName: Runix.Desk.DeskEnemiesSO, Runix.Scripts
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -2178,7 +2178,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runix.Scripts::MapSelectButton
   target: {fileID: 846942532}
-  data: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+  data: {fileID: 11400000, guid: cd2b852c7618e6d49be7dadf2e5ceb0c, type: 2}
   normaltext: 
 --- !u!114 &364018955
 MonoBehaviour:
@@ -2241,7 +2241,7 @@ MonoBehaviour:
         m_MethodName: GetDeskEnemiesSO
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+          m_ObjectArgument: {fileID: 11400000, guid: cd2b852c7618e6d49be7dadf2e5ceb0c, type: 2}
           m_ObjectArgumentAssemblyTypeName: Runix.Desk.DeskEnemiesSO, Runix.Scripts
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -3002,7 +3002,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runix.Scripts::MapSelectButton
   target: {fileID: 846942532}
-  data: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+  data: {fileID: 11400000, guid: 7a4294c3bb67e54458c433a641cfb5f8, type: 2}
   normaltext: 
 --- !u!114 &476406456
 MonoBehaviour:
@@ -3065,7 +3065,7 @@ MonoBehaviour:
         m_MethodName: GetDeskEnemiesSO
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+          m_ObjectArgument: {fileID: 11400000, guid: 7a4294c3bb67e54458c433a641cfb5f8, type: 2}
           m_ObjectArgumentAssemblyTypeName: Runix.Desk.DeskEnemiesSO, Runix.Scripts
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -3202,7 +3202,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runix.Scripts::MapSelectButton
   target: {fileID: 846942532}
-  data: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+  data: {fileID: 11400000, guid: 1debbeb60ef5bc9478f33ada90c7e594, type: 2}
   normaltext: 
 --- !u!114 &524954548
 MonoBehaviour:
@@ -3265,7 +3265,7 @@ MonoBehaviour:
         m_MethodName: GetDeskEnemiesSO
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+          m_ObjectArgument: {fileID: 11400000, guid: 1debbeb60ef5bc9478f33ada90c7e594, type: 2}
           m_ObjectArgumentAssemblyTypeName: Runix.Desk.DeskEnemiesSO, Runix.Scripts
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -4457,7 +4457,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runix.Scripts::MapSelectButton
   target: {fileID: 846942532}
-  data: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+  data: {fileID: 11400000, guid: ff2e6bf34af0ec94492e4ebe79404afb, type: 2}
   normaltext: 
 --- !u!114 &833531473
 MonoBehaviour:
@@ -4520,7 +4520,7 @@ MonoBehaviour:
         m_MethodName: GetDeskEnemiesSO
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+          m_ObjectArgument: {fileID: 11400000, guid: ff2e6bf34af0ec94492e4ebe79404afb, type: 2}
           m_ObjectArgumentAssemblyTypeName: Runix.Desk.DeskEnemiesSO, Runix.Scripts
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -6595,7 +6595,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runix.Scripts::MapSelectButton
   target: {fileID: 846942532}
-  data: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+  data: {fileID: 11400000, guid: 03c425a7d83223749b866db5ea16b4cf, type: 2}
   normaltext: 
 --- !u!114 &1130805538
 MonoBehaviour:
@@ -6658,7 +6658,7 @@ MonoBehaviour:
         m_MethodName: GetDeskEnemiesSO
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+          m_ObjectArgument: {fileID: 11400000, guid: 03c425a7d83223749b866db5ea16b4cf, type: 2}
           m_ObjectArgumentAssemblyTypeName: Runix.Desk.DeskEnemiesSO, Runix.Scripts
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -7678,7 +7678,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runix.Scripts::MapSelectButton
   target: {fileID: 846942532}
-  data: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+  data: {fileID: 11400000, guid: f57b61b7560755048b67e4e33ccd6c04, type: 2}
   normaltext: 
 --- !u!114 &1194051909
 MonoBehaviour:
@@ -7741,7 +7741,7 @@ MonoBehaviour:
         m_MethodName: GetDeskEnemiesSO
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+          m_ObjectArgument: {fileID: 11400000, guid: f57b61b7560755048b67e4e33ccd6c04, type: 2}
           m_ObjectArgumentAssemblyTypeName: Runix.Desk.DeskEnemiesSO, Runix.Scripts
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -9934,7 +9934,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runix.Scripts::MapSelectButton
   target: {fileID: 846942532}
-  data: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+  data: {fileID: 11400000, guid: 79623a63515dc67408377ddf4087233a, type: 2}
   normaltext: 
 --- !u!114 &1644180657
 MonoBehaviour:
@@ -9997,7 +9997,7 @@ MonoBehaviour:
         m_MethodName: GetDeskEnemiesSO
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 11400000, guid: 62824350913634b4daaebd53c8157e00, type: 2}
+          m_ObjectArgument: {fileID: 11400000, guid: 79623a63515dc67408377ddf4087233a, type: 2}
           m_ObjectArgumentAssemblyTypeName: Runix.Desk.DeskEnemiesSO, Runix.Scripts
           m_IntArgument: 0
           m_FloatArgument: 0
