@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daec9a26d69e28d4ab8c88ddb03615af, type: 3}
   m_Name: "Veno\u0131m Jungle"
   m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
-  DeskName: Thunder Plains
+  DeskName: "Veno\u0131m Jungle"
   Description: 
   Icon: {fileID: 0}
   EnemyLists:
