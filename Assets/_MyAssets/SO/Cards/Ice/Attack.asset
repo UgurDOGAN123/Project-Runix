@@ -15,14 +15,13 @@ MonoBehaviour:
   cardName: Ice Attack
   cardDescription: Attack with Ice
   BackgroundImg: {fileID: 6888576493121341014, guid: df716b53b03a8fc4ea886bb4edec8387, type: 3}
-  CardImage: {fileID: 0}
+  CardImage: {fileID: 21300000, guid: 51fab22af7fb5f748b37e2c89f707c24, type: 3}
   ElementImg: {fileID: 21300000, guid: 19b97644c243e444fa7178882a3f369e, type: 3}
   CardTypeImg: {fileID: -990434166601934441, guid: 29ebddc01bb92cf42abda227a96b0e50, type: 3}
   CardOnRun: {fileID: 21300000, guid: 19b97644c243e444fa7178882a3f369e, type: 3}
-  AnimCardSprite: {fileID: 0}
+  AnimCardSprite: {fileID: 21300000, guid: 878d68f6022db734a9483c26d27dd678, type: 3}
   animPrefab: {fileID: 3605390233840207830, guid: 7b051cfb39785c74ba535a33f1f64ff4, type: 3}
   animator: {fileID: 9100000, guid: 20e9e4a181de89946b0c7acc34b3547f, type: 2}
   Value: 10
   element: 8
   cardType: 0
-  DestroyTime: 2
