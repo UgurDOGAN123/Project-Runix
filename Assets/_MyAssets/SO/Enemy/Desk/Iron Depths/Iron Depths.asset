@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Iron Depths
   m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
   DeskName: Iron Depths
-  Description: 
+  Description: Break through walls of stone and shields. Topple the Mountain Colossus.
   Icon: {fileID: 21300000, guid: c136a2ee6e0f5eb4dbba63594f0fe130, type: 3}
   EnemyLists:
   - Enemies:

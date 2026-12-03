@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Thunder Plains
   m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
   DeskName: Thunder Plains
-  Description: 
+  Description: Cross the stormy plains where lightning stuns you. Defeat the Storm
+    Tyrant.
   Icon: {fileID: 21300000, guid: a386f7d5a9e147645958b1da339607e4, type: 3}
   EnemyLists:
   - Enemies:

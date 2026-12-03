@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Frozen Mirror Lake
   m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
   DeskName: Frozen Mirror Lake
-  Description: 
+  Description: Face icy foes that reflect your blows. Shatter the Frost Queen.
   Icon: {fileID: 21300000, guid: a8c1c088e9c1f0a4aaf0e2bc28866166, type: 3}
   EnemyLists:
   - Enemies:

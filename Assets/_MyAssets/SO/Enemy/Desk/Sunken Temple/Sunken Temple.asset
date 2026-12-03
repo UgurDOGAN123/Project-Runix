@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daec9a26d69e28d4ab8c88ddb03615af, type: 3}
   m_Name: Sunken Temple
   m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
-  DeskName: ' Sunken Temple'
-  Description: 
+  DeskName: Sunken Temple
+  Description: Wade through flooded halls where foes heal and cleanse. Outlast the
+    Leviathan.
   Icon: {fileID: 21300000, guid: 645de94f48af45e43a0212fb0aef0a3a, type: 3}
   EnemyLists:
   - Enemies:

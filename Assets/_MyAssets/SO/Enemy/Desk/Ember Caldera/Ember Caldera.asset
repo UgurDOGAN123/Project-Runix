@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Ember Caldera
   m_EditorClassIdentifier: Runix.Scripts::Runix.Desk.DeskEnemiesSO
   DeskName: 'Ember Caldera '
-  Description: 
+  Description: Fight through the volcano's fire demons and burst past the Infernal
+    Overlord.
   Icon: {fileID: 21300000, guid: 7bc3e7a1344ea5347bc05b317f49916c, type: 3}
   EnemyLists:
   - Enemies:
