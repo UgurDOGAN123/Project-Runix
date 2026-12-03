@@ -27,7 +27,7 @@ namespace Runix.UI
             speedManager.OnSpeedChanged -= ChangeGameSpeed;
         }
 
-        void ChangeGameSpeed(int gameSpeed)
+        void ChangeGameSpeed(float gameSpeed)
         {
             if (SpeedID == gameSpeed)
                 myImage.color = SelectedColor;
