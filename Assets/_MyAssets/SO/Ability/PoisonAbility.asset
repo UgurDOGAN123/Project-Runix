@@ -19,6 +19,6 @@ MonoBehaviour:
   animationClip: {fileID: 7400000, guid: 4c509f0b5f636934dbc3393d151719af, type: 2}
   cooldownTurns: 3
   turns: 4
-  startDamage: 5
-  increasePerTick: 5
+  startDamage: 40
+  increasePerTick: 20
   poisonElement: 6

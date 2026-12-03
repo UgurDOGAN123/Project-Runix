@@ -22,9 +22,8 @@ MonoBehaviour:
   AnimCardSprite: {fileID: 21300000, guid: d46cb11e1aa02d9458efe9b42c89ba8d, type: 3}
   animPrefab: {fileID: 3605390233840207830, guid: 7b051cfb39785c74ba535a33f1f64ff4, type: 3}
   animator: {fileID: 9100000, guid: 20f45ce1fff383c4cbad946f4f1a11d4, type: 2}
-  Value: 20
+  Value: 50
   element: 0
   cardType: 3
-  DestroyTime: 1
   turns: 2
   healRatio: 1

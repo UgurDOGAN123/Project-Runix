@@ -19,5 +19,5 @@ MonoBehaviour:
   animationClip: {fileID: 7400000, guid: 4c509f0b5f636934dbc3393d151719af, type: 2}
   cooldownTurns: 3
   turns: 2
-  damage: 20
+  damage: 100
   healRatio: 1
