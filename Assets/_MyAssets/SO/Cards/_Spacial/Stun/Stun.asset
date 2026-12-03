@@ -15,7 +15,7 @@ MonoBehaviour:
   cardName: Stun
   cardDescription: Play and Stun your enemy
   BackgroundImg: {fileID: 6888576493121341014, guid: df716b53b03a8fc4ea886bb4edec8387, type: 3}
-  CardImage: {fileID: 0}
+  CardImage: {fileID: 21300000, guid: 12b145923709396408348579ae35fa16, type: 3}
   ElementImg: {fileID: 21300000, guid: dea64fb7e36412a4fb45ad661ec11c7b, type: 3}
   CardTypeImg: {fileID: 49405101, guid: 29ebddc01bb92cf42abda227a96b0e50, type: 3}
   CardOnRun: {fileID: 21300000, guid: dea64fb7e36412a4fb45ad661ec11c7b, type: 3}
@@ -25,5 +25,4 @@ MonoBehaviour:
   Value: 1
   element: 0
   cardType: 3
-  DestroyTime: 2
   turns: 2

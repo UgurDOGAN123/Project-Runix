@@ -15,7 +15,7 @@ MonoBehaviour:
   cardName: Poison
   cardDescription: Poisons the enemy for 2 turns. Damage grows each turn.
   BackgroundImg: {fileID: 6888576493121341014, guid: df716b53b03a8fc4ea886bb4edec8387, type: 3}
-  CardImage: {fileID: 0}
+  CardImage: {fileID: 21300000, guid: 5f6d0db6dea0ab242bd65183b69d41ee, type: 3}
   ElementImg: {fileID: 21300000, guid: dd132ce44c66d044c9587fc3dd9f7de7, type: 3}
   CardTypeImg: {fileID: 49405101, guid: 29ebddc01bb92cf42abda227a96b0e50, type: 3}
   CardOnRun: {fileID: 21300000, guid: dd132ce44c66d044c9587fc3dd9f7de7, type: 3}
