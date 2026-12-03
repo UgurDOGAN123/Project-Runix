@@ -7,5 +7,7 @@ namespace Runix.UI.CharacterBuild
     {
         protected override Sprite GetIcon(DeckSO d) => d.icon;
         protected override string GetDescription(DeckSO d) => d.description;
+
+        protected override string GetName(DeckSO data) => data.displayName;
     }
 }

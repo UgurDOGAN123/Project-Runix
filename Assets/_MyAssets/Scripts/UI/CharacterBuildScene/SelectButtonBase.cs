@@ -8,7 +8,7 @@ namespace Runix.UI.CharacterBuild
     public abstract class SelectButtonBase<T> : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
         where T : ScriptableObject
     {
-        [SerializeField] TMP_Text target;
+        [SerializeField] TMP_Text description, nameText;
         [FormerlySerializedAs("deckSO")]
         [FormerlySerializedAs("abilitySO")]
         [FormerlySerializedAs("DeskEnemies")]
@@ -17,6 +17,7 @@ namespace Runix.UI.CharacterBuild
 
         protected abstract Sprite GetIcon(T data);
         protected abstract string GetDescription(T data);
+        protected abstract string GetName(T data);
 
         void Start()
         {
@@ -27,12 +28,14 @@ namespace Runix.UI.CharacterBuild
 
         public void OnPointerEnter(PointerEventData eventData)
         {
-            if (target != null) target.text = GetDescription(data);
+            if (description != null) description.text = GetDescription(data);
+            if (nameText != null) nameText.text = GetName(data);
         }
 
         public void OnPointerExit(PointerEventData eventData)
         {
-            if (target != null) target.text = normaltext;
+            if (description != null) description.text = normaltext;
+            if (nameText != null) nameText.text = normaltext;
         }
     }
 }
