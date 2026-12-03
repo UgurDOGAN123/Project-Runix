@@ -11544,7 +11544,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3736720894275029168, guid: 520ba1e45a2c718488f3f7be0470e8d6, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 76
+      value: 960
       objectReference: {fileID: 0}
     - target: {fileID: 3736720894275029168, guid: 520ba1e45a2c718488f3f7be0470e8d6, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -11562,9 +11562,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4877558177011356067, guid: 520ba1e45a2c718488f3f7be0470e8d6, type: 3}
+      propertyPath: m_fontSize
+      value: 33.2
+      objectReference: {fileID: 0}
     - target: {fileID: 6005876941071137115, guid: 520ba1e45a2c718488f3f7be0470e8d6, type: 3}
       propertyPath: m_Name
       value: Card
+      objectReference: {fileID: 0}
+    - target: {fileID: 6005876941071137115, guid: 520ba1e45a2c718488f3f7be0470e8d6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
