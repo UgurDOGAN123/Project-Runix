@@ -25,5 +25,5 @@ MonoBehaviour:
   specialDeck: {fileID: 11400000, guid: 75d67b67e797e61459c0785bcb902df7, type: 2}
   ability: {fileID: 0}
   EnemyType: 0
-  Pattern: {fileID: 11400000, guid: 9c31464bd76a78e4f9faf8ce6dc7a007, type: 2}
+  Pattern: {fileID: 11400000, guid: f575a1e19d758cf4da8c670f83970556, type: 2}
   EnemyIcon: {fileID: 21300000, guid: 6ef66da7a45f76d4183b8e79c7ab1e58, type: 3}
