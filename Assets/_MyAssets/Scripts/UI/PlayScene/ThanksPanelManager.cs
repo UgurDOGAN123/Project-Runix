@@ -11,6 +11,11 @@ namespace Runix
             SceneManager.LoadScene(SceneNameStruct.CharacterBuild);
         }
 
+        public void ExitTheMenu()
+        {
+            SceneManager.LoadScene(SceneNameStruct.MainMenu);
+        }
+
         public void Exit()
         {
             Application.Quit();
