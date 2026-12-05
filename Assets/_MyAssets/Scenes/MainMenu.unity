@@ -1602,6 +1602,7 @@ GameObject:
   - component: {fileID: 978963701}
   - component: {fileID: 978963700}
   - component: {fileID: 978963699}
+  - component: {fileID: 978963703}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -1697,6 +1698,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &978963703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 978963698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46329cf93fca7df43a947ff3c79d20b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Runix.Scripts::Runix.ThanksPanelManager
 --- !u!1 &1031259212
 GameObject:
   m_ObjectHideFlags: 0
@@ -2674,6 +2687,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 978963703}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Exit
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Runix.ThanksPanelManager, Runix.Scripts
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3448,6 +3489,34 @@ PrefabInstance:
     - target: {fileID: 5421112942285766112, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 978963703}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: PlayAgain
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Runix.ThanksPanelManager, Runix.Scripts
+      objectReference: {fileID: 0}
+    - target: {fileID: 7126107291805531878, guid: ec62080f293a65b40ba58c9a20a7eea5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
