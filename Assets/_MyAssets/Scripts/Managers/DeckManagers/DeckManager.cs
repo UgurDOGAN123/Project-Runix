@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Runix.Card;
 using Runix.Character;
 using Runix.Managers.Anim;
+using Runix.Sound;
 using UnityEngine;
 
 namespace Runix.Managers
@@ -111,7 +112,8 @@ namespace Runix.Managers
                     if (model.IsHandFull(Character.DeckLimits.MaxHandCardCount)) break;
 
                     if (model.NeedsReshuffle) await ReplaceToTrashcan();
-                    if (!model.TryDraw(out _)) break;                     // önce veri
+                    if (!model.TryDraw(out _)) break;
+                    if (playerID == PlayerIds.Player) AudioManager.Play(Sfx.Card);// önce veri
                     await animManager.AnimPlayer("MoveHand", playerID);   // sonra animasyon
                     UpdateUI?.Invoke(onHandDeck);
                 }

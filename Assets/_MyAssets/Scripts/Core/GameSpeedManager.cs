@@ -44,11 +44,11 @@ namespace Runix.Managers
             }
             else if (Input.GetKeyDown(KeyCode.Alpha2))
             {
-                ChangeGameSpeed(1.5f);
+                ChangeGameSpeed(2);
             }
             else if (Input.GetKeyDown(KeyCode.Alpha3))
             {
-                ChangeGameSpeed(2);
+                ChangeGameSpeed(3);
             }
         }
 
@@ -64,6 +64,7 @@ namespace Runix.Managers
         //space, 1,2,3 fonk
         public void ChangeGameSpeed(float speed)
         {
+
             if (speed != 0)
                 currentSpeed = speed;
 

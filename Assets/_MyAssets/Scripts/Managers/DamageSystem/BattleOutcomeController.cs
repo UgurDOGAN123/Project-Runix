@@ -1,5 +1,6 @@
 ﻿using Runix.Damage;
 using Runix.Managers;
+using Runix.Sound;
 using Runix.TurnControlSystem;
 using UnityEngine;
 
@@ -32,6 +33,7 @@ namespace Runix.DamageSystem
             if (finished) return; // ikisi aynı anda ölürse sadece ilki sayılır
             finished = true;
 
+            AudioManager.Play(Sfx.Lose);
             TurnControlManager.instance.EndBattle();
             LosePanel.SetActive(true);
 
@@ -41,6 +43,7 @@ namespace Runix.DamageSystem
             if (finished) return; // ikisi aynı anda ölürse sadece ilki sayılır
             finished = true;
 
+            AudioManager.Play(Sfx.Win);
             TurnControlManager.instance.EndBattle();
             if (DeskManager.instance.DeskCount >= 3)
             {

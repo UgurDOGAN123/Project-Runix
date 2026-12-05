@@ -6,7 +6,7 @@ namespace Runix.UI
 {
     public class GameSpeedUI : MonoBehaviour
     {
-        [SerializeField] int SpeedID;
+        [SerializeField] float SpeedID;
         [SerializeField] Color MainColor = Color.white;
         [SerializeField] Color SelectedColor = Color.red;
         [SerializeField] GameSpeedManager speedManager;

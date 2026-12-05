@@ -4,6 +4,7 @@ using Runix.Character;
 using Runix.Core;
 using Runix.Desk;
 using Runix.Managers;
+using Runix.Sound;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -58,7 +59,7 @@ namespace Runix.UI.CharacterBuild
             DeskManager.instance.deskEnemies = deskEnemiesSO;
 
             DeskManager.instance.ResetRun();
-
+            AudioManager.Play(Sfx.Start);
             SceneManager.LoadScene(SceneNameStruct.PlayScene);
             // burada Sahne geçiþi async olaiblir belki bakýlacak
         }

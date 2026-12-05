@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4764938085551215078
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4143744765111963943}
+  - component: {fileID: 985297280315377493}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4143744765111963943
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4764938085551215078}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &985297280315377493
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4764938085551215078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 387ba3d8a555e0246a6024e678d5f407, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Runix.Scripts::Runix.Sound.AudioManager
+  menuMusic: {fileID: 8300000, guid: 679271753e6e70640b3f5fe7821e0afe, type: 3}
+  battleMusic: {fileID: 8300000, guid: d570178ad372bc249af795b099c49db3, type: 3}
+  bossMusic: {fileID: 8300000, guid: 9c554d0001d596f47a8e62d9e386dcdb, type: 3}
+  startSfx: {fileID: 8300000, guid: b76ff916d955d934eaeb494cfb14f3f8, type: 3}
+  cardSfx: {fileID: 8300000, guid: 90130bf23c1ab2b46b96e92a1653b2ae, type: 3}
+  winSfx: {fileID: 8300000, guid: d82f007f6a4a4304a9606a730d5fb9b4, type: 3}
+  loseSfx: {fileID: 8300000, guid: f5e06443fd291f645a8b43806e1f582a, type: 3}
+  musicVolume: 0.5
+  sfxVolume: 0.8
+  duckAmount: 0.2
